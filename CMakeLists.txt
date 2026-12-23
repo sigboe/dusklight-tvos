@@ -625,7 +625,7 @@ if (APPLE)
         option(DUSK_APPLE_CODE_SIGNING
             "Enable local iOS/tvOS code signing (off for public unsigned builds)" OFF)
         option(DUSK_ENABLE_ICLOUD_SAVE_SYNC
-            "Enable CloudKit save synchronization in Apple builds" ON)
+            "Enable CloudKit save synchronization in Apple builds" OFF)
     endif ()
     if (IOS)
         set(DUSK_RESOURCE_DIR ${CMAKE_CURRENT_SOURCE_DIR}/platforms/ios)
